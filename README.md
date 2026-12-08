@@ -46,3 +46,25 @@ Utla Tarun Sai
 The following graph compares actual house prices with the prices predicted by the Linear Regression model.
 
 ![Actual vs Predicted House Prices](house_price_prediction.png)
+
+## Sample Prediction
+
+Example input:
+
+- Area: 1500 square feet
+- Bedrooms: 3
+- Floors: 2
+- House Age: 5 years
+
+Predicted House Price:
+
+Rs. 4136845.65
+
+## Model Evaluation
+
+- Algorithm: Linear Regression
+- Mean Absolute Error: 112738.31
+- R2 Score: 0.994
+
+## Note
+This project uses a small illustrative dataset for learning and demonstration. Predictions should not be treated as actual market valuations.
