@@ -40,3 +40,9 @@ Linear Regression
 
 ## Created By
 Utla Tarun Sai
+
+## Project Output
+
+The following graph compares actual house prices with the prices predicted by the Linear Regression model.
+
+![Actual vs Predicted House Prices](house_price_prediction.png)
